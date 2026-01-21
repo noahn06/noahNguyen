@@ -10,64 +10,135 @@
     <link rel="stylesheet" href = "styles.css">
 </head>
 <body>
-    <header>
-        <div class = intro>
+    <header class = "main-header">
+        <div class = "intro">
             <h1>Noah Nguyen's Blog</h1>
         </div>
         <nav>
-            <ul>
-                <li><a href = "index.html">blog</a></li>
-                <li><a href = "about.html">about</a></li>
-                <li><a href = "gallery.html">gallery</a></li>
-            </ul>
+              -> <a href = "index.html">blog</a>
+              <a href = "gallery.html">gallery</a>
+              <a href = "about.html">about</a>
         </nav>
     </header>  
     <main>
-        <p>Hello my name is Noah, welcome to my personal blog!</p>
-        <P>I'll write about stuff that I do, think about, or wonder.</P>
-        <h2>Entries: </h2>
+        
+        <aside class ="sidebar">
+          <img src="media/grove.JPG" alt="grove" width="500" height="300" />
+          <img src="media/friends.JPG" alt="grove" width="500" height="300" />
+          <img src="media/monaLisa.JPG" alt="grove" width="500" height="300" />
+          <img src="media/grove.JPG" alt="grove" width="500" height="300" />
+          <img src="media/friends.JPG" alt="grove" width="500" height="300" />
+          <img src="media/monaLisa.JPG" alt="grove" width="500" height="300" />
+          <img src="media/grove.JPG" alt="grove" width="500" height="300" />
+          <img src="media/friends.JPG" alt="grove" width="500" height="300" />
+          <img src="media/monaLisa.JPG" alt="grove" width="500" height="300" />
+          <img src="media/grove.JPG" alt="grove" width="500" height="300" />
+          <img src="media/friends.JPG" alt="grove" width="500" height="300" />
+          <img src="media/monaLisa.JPG" alt="grove" width="500" height="300" />
+        </aside>
+        <section class = "blog-feed">
 
-        <div class = blog-entry>
-          <h3>Today: 1/19/2026 || 11:49PM</h3>
-          <p>
-            Today I made some great chicken and pancakes with my buddy Aiden Yip. It was gonna be chicken and waffles but the waffle maker press thing that
-            he brought didn't work. It started around like 10:00AM where we had to go to Safeway to get chicken and buttermilk for the brine. We didn't get
-            all wrapped up with cooking and cleaning till like 2:30PM, so like 4.5 hours. I don't think I will be making fried chicken again lol.
-          </p>
-          <div class="photo">
-                <figure>
-                    <img 
-                        src="media/chickenPancake.jpg" 
-                        alt="chicken pancakes"
-                        width="500"
-                        height="300"
-                    />
-                    <figcaption>Noah and Aiden chicken and pancake lunch, bomb.com</figcaption>
-                </figure>
-            </div>
-          <p>
-            I've been getting my ass kicked in my CSE312: foundations of computing II and CSE332: data structures classes and it's really not that awesome
-            I don't know how to do anything else but put my head down and work so I will be continuing to do that. This upcoming weekend I have the WINFO
-            Hackathon which will be my first hackathon ever. If Sidiq doesn't get on the team we will literally lose, and if he does get on the team we will
-            most assuredly win. Fingers crossed.
-          </p>
-          <p>
-            Another thing on my mind is this ID Tech Summer Instructor job. I really did put in a lot of work in my application rounds, all 3 of them! I 
-            spent a good hour writing up my application and response questions, spent a few hours putting together what I think is a great 8-minute
-            teaching instruction demo, and spent 2 nights doing mock ID Tech interviews with my girl. I thought the real innterview in the 3rd round went 
-            good, definitely not bad! She said that it would take like 2 weeks for me to hear back about a decision, and my interview was on 01/06/26 soo
-            tomorrow is when I'll email Lori (interviewer) and find out if I get the job..........
-          </p>
-          <p>
-            Anyway, that's it for now, I'll work on the HTML nav bar and CSS shit later, I'm too swamped with life and school to worry about this blog :/
-          </p>
-        </div>
-        <div class = blog-entry>
-            <h3>Today: 1/13/2026 || 01:19AM</h3>
+          <h2>Entries: </h2>
+
+          <article class = "blog-entry">
+            <div class = "entry-heading">
+              <div class = "entry-title">
+                <h2>WINFO Success and the ID Tech Mystery</h2>
+              </div>
+              <div class = "entry-date">
+                <h3>1/20/2026 || 11:57PM</h3>
+              </div>
+            </div>  
             <p>
-                I did a ton of stuff today. Including making this webpage.
+              Well Sidiq ended up getting on the <a href ="https://ischool.uw.edu/diversity/resources/student-groups/winfo" target="_blank">WINFO</a> team a 
+              week ago and decided not to let anybody know. I was stressing out for nothing LMAO. Me, Andy, Caprice, and Sidiq all met up today at Ode 
+              and discussed more implementation details of our ########## project. Details will not be shared.... Secrecy is of the utmost importance to preserve
+              our hackathon winning idea.
             </p>
-        </div>
+            <p>
+              Still waiting to hear back from ID Tech, emailed Lori but she is probably busy interviewing other people or some shit like that. I hope I get the job,
+              my summer income to pay rent is banking on this job lowkey.
+            </p>
+            <p>
+              I am gonna work on the styling of the blog a little tonight, plans are to finally make the nav bar, change background color and text color, push the footer
+              down to bottom of page, add boxes for entries stuff like that. Bye bye.
+            </p>
+          </article>
+
+          <article class = "blog-entry">
+            <div class = "entry-heading">
+              <div class = "entry-title">
+                <h2>Chicken & Pancakes, Classes, WINFO, and Employment Woes</h2>
+              </div>
+              <div class = "entry-date">
+                <h3>1/19/2026 || 11:49PM</h3>
+              </div>
+            </div>    
+            <p>
+              Today I made some great chicken and pancakes with my buddy Aiden Yip. It was gonna be chicken and waffles but the waffle maker press thing that
+              he brought didn't work. It started around like 10:00AM where we had to go to Safeway to get chicken and buttermilk for the brine. We didn't get
+              all wrapped up with cooking and cleaning till like 2:30PM, so like 4.5 hours. I don't think I will be making fried chicken again lol.
+            </p>
+            <div class="photo">
+                  <figure>
+                      <img 
+                          src="media/chickenPancake.jpg" 
+                          alt="chicken pancakes"
+                          width="500"
+                          height="300"
+                      />
+                      <figcaption>Noah and Aiden chicken and pancake lunch, bomb.com</figcaption>
+                  </figure>
+              </div>
+            <p>
+              I've been getting my ass kicked in my CSE312: foundations of computing II and CSE332: data structures classes and it's really not that awesome
+              I don't know how to do anything else but put my head down and work so I will be continuing to do that. This upcoming weekend I have the WINFO
+              Hackathon which will be my first hackathon ever. If Sidiq doesn't get on the team we will literally lose, and if he does get on the team we will
+              most assuredly win. Fingers crossed.
+            </p>
+            <p>
+              Another thing on my mind is this ID Tech Summer Instructor job. I really did put in a lot of work in my application rounds, all 3 of them! I 
+              spent a good hour writing up my application and response questions, spent a few hours putting together what I think is a great 8-minute
+              teaching instruction demo, and spent 2 nights doing mock ID Tech interviews with my girl. I thought the real innterview in the 3rd round went 
+              good, definitely not bad! She said that it would take like 2 weeks for me to hear back about a decision, and my interview was on 01/06/26 soo
+              tomorrow is when I'll email Lori (interviewer) and find out if I get the job..........
+            </p>
+            <p>
+              Anyway, that's it for now, I'll work on the HTML nav bar and CSS shit later, I'm too swamped with life and school to worry about this blog :/
+            </p>
+          </article>
+
+          <article class = "blog-entry">
+            <div class = "entry-heading">
+              <div class = "entry-title">
+                <h2>Nothing Burger</h2>
+              </div>
+              <div class = "entry-date">
+                <h3>1/13/2026 || 01:19AM</h3>
+              </div>
+            </div>
+              <p>
+                  I did a ton of stuff today. Including making this webpage.
+              </p>
+          </article>
+        </section>
+          
+
+        <aside class ="sidebar">
+          <img src="media/grove.JPG" alt="grove" width="500" height="300" />
+          <img src="media/friends.JPG" alt="grove" width="500" height="300" />
+          <img src="media/monaLisa.JPG" alt="grove" width="500" height="300" />
+          <img src="media/grove.JPG" alt="grove" width="500" height="300" />
+          <img src="media/friends.JPG" alt="grove" width="500" height="300" />
+          <img src="media/monaLisa.JPG" alt="grove" width="500" height="300" />
+          <img src="media/grove.JPG" alt="grove" width="500" height="300" />
+          <img src="media/friends.JPG" alt="grove" width="500" height="300" />
+          <img src="media/monaLisa.JPG" alt="grove" width="500" height="300" />
+          <img src="media/grove.JPG" alt="grove" width="500" height="300" />
+          <img src="media/friends.JPG" alt="grove" width="500" height="300" />
+          <img src="media/monaLisa.JPG" alt="grove" width="500" height="300" />
+        </aside>
+
     </main>
 
     <footer>
